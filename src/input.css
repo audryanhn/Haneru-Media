@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-one: #662d91;
+}
+
+.navli {
+  @apply py-5 px-3 hover:bg-purple-900;
+}
